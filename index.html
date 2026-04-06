@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - IT Student</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="cv-content" class="hidden">
+        <!-- NAVIGATION BAR -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-code"></i> Portfolio
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                </ul>
+                <div id="user-button" class="user-button"></div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="greetings">Hello, I'm</p>
+                <h1 class="hero-title">Rhea Angeline G. Manipon</h1>
+                <p class="hero-subtitle">And I'm an <span class="highlight">IT Student</span></p>
+                <p class="hero-description">
+                    Passionate Information Technology student at Angeles University Foundation, focused on building modern and responsive digital experiences. 
+                    I am driven by web development, software solutions, and strong technical fundamentals in IT.
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/rheamanipon" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rhea-angeline-manipon-003042378" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:maniponrhea1@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-secondary">Contact Me</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="glow-circle"></div>
+                    <img src="profile.png" alt="Profile Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTAINER FOR MAIN CONTENT -->
+    <div class="container">
+
+        <!-- MAIN CONTENT (RIGHT COLUMN) -->
+        <main class="main-content">
+            <!-- ABOUT SECTION -->
+            <section class="about-section" id="about">
+                <div class="section-container">
+                    <h2 class="section-heading">About Me</h2>
+                    <p class="about-text">
+                        I am an IT student at Angeles University Foundation, driven by a passion for building modern web experiences and practical software solutions. 
+                        I enjoy learning frontend and backend development, improving application usability, and applying reliable IT practices to real-world challenges.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Email:</span>
+                            <span class="detail-value">maniponrhea1@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Phone:</span>
+                            <span class="detail-value">0933-457-3042</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">Mabalacat City, Pampanga</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Education:</span>
+                            <span class="detail-value">AUF - BS Information Technology</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATION SECTION -->
+            <section class="education-section">
+                <div class="section-container">
+                    <h2 class="section-heading">Education</h2>
+                    
+                    <div class="education-item">
+                        <div class="education-header">
+                            <h3>Bachelor of Science in Information Technology</h3>
+                            <span class="year">2023 – Present</span>
+                        </div>
+                        <p class="institution">
+                            <i class="fas fa-university"></i> Angeles University Foundation (AUF)
+                        </p>
+                        <p class="education-description">
+                            Currently pursuing a Bachelor of Science in Information Technology at AUF, building strong skills in software development, systems analysis, and web technologies.
+                        </p>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-header">
+                            <h3>Senior High School</h3>
+                            <span class="year">2021 – 2023</span>
+                        </div>
+                        <p class="institution">
+                            <i class="fas fa-school"></i> Children of Fatima School Inc.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TECHNICAL SKILLS SECTION -->
+            <section class="skills-section" id="skills">
+                <div class="section-container">
+                    <h2 class="section-heading">Technical Skills</h2>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-code"></i> Frontend</h4>
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>React.js (Basic)</li>
+                                <li>Responsive Web Design</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-server"></i> Backend</h4>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>PHP (Basic)</li>
+                                <li>REST API Development</li>
+                                <li>CRUD Operations</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-database"></i> Database</h4>
+                            <ul>
+                                <li>SQL query writing</li>
+                                <li>MySQL / PostgreSQL basics</li>
+                                <li>Schema design & data validation</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4><i class="fas fa-tools"></i> Tools & Others</h4>
+                            <ul>
+                                <li>Git & GitHub</li>
+                                <li>VS Code</li>
+                                <li>Figma</li>
+                                <li>Postman</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section class="projects-section" id="projects">
+                <div class="section-container">
+                    <h2 class="section-heading">Projects</h2>
+                
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>IoT Tracking System (LATCH)</h3>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <p class="project-description">
+                            An innovative Internet of Things (IoT) tracking system designed for asset identification and 
+                            real-time location monitoring. The system is engineered to function reliably even during power 
+                            interruptions, ensuring continuous tracking and data integrity.
+                        </p>
+                        <div class="features">
+                            <h4>System Purpose:</h4>
+                            <ul>
+                                <li>Real-time asset tracking and identification</li>
+                                <li>Location monitoring across multiple zones</li>
+                                <li>Reliable operation during power outages</li>
+                                <li>Data persistence and synchronization</li>
+                                <li>Alert generation for asset movements</li>
+                            </ul>
+                        </div>
+                        <div class="technologies">
+                            <span class="tech-tag">IoT Devices</span>
+                            <span class="tech-tag">Backend Integration</span>
+                            <span class="tech-tag">Database</span>
+                            <span class="tech-tag">Real-time Tracking</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="footer" id="contact">
+                <div class="section-container">
+                    <p>&copy; 2026 IT Student Portfolio. All rights reserved.</p>
+                    <p>Last Updated: April 2026</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+</div>
+
+    <div id="app" class="hidden"></div>
+
+    <script
+        defer
+        crossorigin="anonymous"
+        src="https://worthy-hermit-95.clerk.accounts.dev/npm/@clerk/ui@1/dist/ui.browser.js"
+        type="text/javascript"
+    ></script>
+
+    <script
+        defer
+        crossorigin="anonymous"
+        data-clerk-publishable-key="pk_test_d29ydGh5LWhlcm1pdC05NS5jbGVyay5hY2NvdW50cy5kZXYk"
+        src="https://worthy-hermit-95.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js"
+        type="text/javascript"
+    ></script>
+
+    <script>
+        window.addEventListener('load', async function () {
+            await Clerk.load({
+                ui: { ClerkUI: window.__internal_ClerkUICtor },
+            })
+
+            const cvContent = document.getElementById('cv-content')
+            const app = document.getElementById('app')
+            const userButtonDiv = document.getElementById('user-button')
+
+            function showAuthenticatedUI() {
+                if (cvContent) cvContent.classList.remove('hidden')
+                if (app) {
+                    app.classList.add('hidden')
+                    app.innerHTML = ''
+                }
+                if (userButtonDiv) {
+                    userButtonDiv.innerHTML = ''
+                    Clerk.mountUserButton(userButtonDiv)
+                }
+            }
+
+            function showSignInUI() {
+                if (cvContent) cvContent.classList.add('hidden')
+                if (app) {
+                    app.classList.remove('hidden')
+                    app.innerHTML = `
+                        <div id="sign-in" class="clerk-signin"></div>
+                    `
+                    const signInDiv = document.getElementById('sign-in')
+                    Clerk.mountSignIn(signInDiv)
+                }
+            }
+
+            if (Clerk.isSignedIn) {
+                showAuthenticatedUI()
+            } else {
+                showSignInUI()
+            }
+        })
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
